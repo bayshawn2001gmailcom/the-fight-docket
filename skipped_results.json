@@ -105,5 +105,39 @@
       "event"
     ],
     "logged_at": "2026-11-15"
+  },
+  {
+    "fight": "Agit Kabayel vs Nelson Hysa",
+    "event": "",
+    "missing": [
+      "event",
+      "time"
+    ],
+    "logged_at": "2026-11-29"
+  },
+  {
+    "fight": "Aloys Junior vs Artur Mann",
+    "event": "",
+    "missing": [
+      "event",
+      "time"
+    ],
+    "logged_at": "2026-11-29"
+  },
+  {
+    "fight": "Emanuel Odiase vs Mike Perez",
+    "event": "",
+    "missing": [
+      "event"
+    ],
+    "logged_at": "2026-11-29"
+  },
+  {
+    "fight": "Andy Cruz vs Artur Subkhankulov",
+    "event": "",
+    "missing": [
+      "event"
+    ],
+    "logged_at": "2026-11-29"
   }
 ]
