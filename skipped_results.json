@@ -173,5 +173,21 @@
       "event"
     ],
     "logged_at": "2026-11-29"
+  },
+  {
+    "fight": "Agit Kabayel vs Nelson Hysa",
+    "event": "Agit Kabayel vs. Nelson Hysa",
+    "missing": [
+      "time"
+    ],
+    "logged_at": "2026-11-29"
+  },
+  {
+    "fight": "Aloys Junior vs Artur Mann",
+    "event": "Agit Kabayel vs. Nelson Hysa",
+    "missing": [
+      "time"
+    ],
+    "logged_at": "2026-11-29"
   }
 ]
