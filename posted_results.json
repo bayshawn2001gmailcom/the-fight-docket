@@ -673,5 +673,14 @@
     "tweet": "https://x.com/thefightdocket/status/2121865874365657337",
     "card": "",
     "posted_at": "2026-11-15"
+  },
+  "massey-vs-tabiti--zuffa-boxing-14": {
+    "winner": "Andrew Tabiti",
+    "loser": "Jack Massey",
+    "method": "Decision (Unanimous)",
+    "event": "Zuffa Boxing 14",
+    "tweet": "https://x.com/thefightdocket/status/2129137297312366923",
+    "card": "",
+    "posted_at": "2026-12-05"
   }
 }
