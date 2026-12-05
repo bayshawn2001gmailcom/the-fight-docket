@@ -222,5 +222,30 @@
       "winner photo"
     ],
     "logged_at": "2026-12-05"
+  },
+  {
+    "fight": "Adam Azim vs Gabriel Valenzuela",
+    "event": "",
+    "missing": [
+      "event"
+    ],
+    "logged_at": "2026-12-05"
+  },
+  {
+    "fight": "Aaron McKenna vs Jevgenis Aleksejevs",
+    "event": "",
+    "missing": [
+      "event"
+    ],
+    "logged_at": "2026-12-05"
+  },
+  {
+    "fight": "Frazer Clarke vs Dan Garber",
+    "event": "",
+    "missing": [
+      "event",
+      "time"
+    ],
+    "logged_at": "2026-12-05"
   }
 ]
