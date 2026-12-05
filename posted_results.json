@@ -682,5 +682,14 @@
     "tweet": "https://x.com/thefightdocket/status/2129137297312366923",
     "card": "",
     "posted_at": "2026-12-05"
+  },
+  "aleksejevs-vs-mckenna--zuffa-boxing-14": {
+    "winner": "Aaron McKenna",
+    "loser": "Jevgenis Aleksejevs",
+    "method": "Decision (Unanimous)",
+    "event": "Zuffa Boxing 14",
+    "tweet": "https://x.com/thefightdocket/status/2129209105814286842",
+    "card": "",
+    "posted_at": "2026-12-05"
   }
 }
