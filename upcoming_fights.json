@@ -1,47 +1,53 @@
 {
-  "crawled_at": "2026-11-14T02:50:15.553087Z",
+  "crawled_at": "2026-12-05T04:00:19.849887Z",
   "ufc": [
     {
-      "event": "UFC 334",
-      "main_fight": "Gane vs Hokit",
-      "date": "2026-10-14T21:00:00Z",
-      "location": "Madison Square Garden, New York, NY, United States"
-    },
-    {
-      "event": "UFC Fight Night",
-      "main_fight": "Prochazka vs Stirling",
-      "date": "2026-11-21T13:00:00Z",
-      "location": "ABHA Arena, Doha, Qatar"
-    },
-    {
-      "event": "UFC Fight Night",
-      "main_fight": "Adesanya vs Magomedov",
-      "date": "2026-12-05T13:00:00Z",
-      "location": "The Venue, Riyadh, Saudi Arabia"
+      "event": "UFC Saudi Arabia",
+      "main_fight": "Adesanya vs Kopylov",
+      "date": "2026-12-05",
+      "location": "Riyadh, Saudi Arabia"
     },
     {
       "event": "UFC 335",
       "main_fight": "Oliveira vs Lopes",
-      "date": "2026-12-12T21:00:00Z",
+      "date": "2026-12-12",
       "location": "T-Mobile Arena, Las Vegas, NV, United States"
     },
     {
       "event": "UFC Fight Night",
-      "main_fight": "TBD vs TBD",
-      "date": "2027-01-16T20:00:00Z",
+      "main_fight": "Rodriguez vs Garcia",
+      "date": "2027-01-16",
       "location": "American Airlines Center, Dallas, TX, United States"
     },
     {
       "event": "UFC Fight Night",
+      "main_fight": "Brady vs Bonfim",
+      "date": "2027-01-23",
+      "location": "Meta APEX, Las Vegas, NV, United States"
+    },
+    {
+      "event": "UFC Fight Night",
       "main_fight": "Van vs Kape",
-      "date": "2027-01-30T21:00:00Z",
-      "location": "Scotiabank Arena, Toronto, ON, Canada"
+      "date": "2027-01-30",
+      "location": "Scotiabank Arena, Toronto, Canada"
     },
     {
       "event": "UFC Fight Night",
       "main_fight": "Salkilld vs Saint Denis",
-      "date": "2027-02-06T17:00:00Z",
+      "date": "2027-02-06",
       "location": "Afterpay Arena, Sydney Olympic Park, NSW, Australia"
+    },
+    {
+      "event": "UFC Fight Night",
+      "main_fight": "Pyfer vs Nickal",
+      "date": "2027-02-13",
+      "location": "Rocket Arena, Cleveland, OH, United States"
+    },
+    {
+      "event": "UFC 337",
+      "main_fight": "TBD vs TBD",
+      "date": "2027-02-20",
+      "location": "Kia Center, Orlando, FL, United States"
     }
   ],
   "boxing": []
