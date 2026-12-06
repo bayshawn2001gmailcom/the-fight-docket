@@ -313,5 +313,38 @@
       "time"
     ],
     "logged_at": "2026-12-06"
+  },
+  {
+    "fight": "Conah Walker vs Alexis Rocha",
+    "event": "Conah Walker vs. Alexis Rocha",
+    "missing": [
+      "time"
+    ],
+    "logged_at": "2026-12-06"
+  },
+  {
+    "fight": "David Benavidez vs Michal Cieslak",
+    "event": "David Benavidez vs. Micha\u0142 Cie\u015blak",
+    "missing": [
+      "time"
+    ],
+    "logged_at": "2026-12-06"
+  },
+  {
+    "fight": "Stephanie Pineiro vs Litzy Vazquez",
+    "event": "Litzy Vazquez vs. Stephanie Pineiro",
+    "missing": [
+      "winner photo"
+    ],
+    "logged_at": "2026-12-06"
+  },
+  {
+    "fight": "Marco Romero vs Cruse Stewart",
+    "event": "",
+    "missing": [
+      "event",
+      "time"
+    ],
+    "logged_at": "2026-12-06"
   }
 ]
