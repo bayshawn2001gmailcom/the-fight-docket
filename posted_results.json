@@ -691,5 +691,14 @@
     "tweet": "https://x.com/thefightdocket/status/2129209105814286842",
     "card": "",
     "posted_at": "2026-12-05"
+  },
+  "jnr-vs-mendoza--ortiz-jnr-vs-mendoza": {
+    "winner": "Vergil Ortiz Jnr",
+    "loser": "Brian Mendoza",
+    "method": "Decision (Majority)",
+    "event": "Ortiz Jnr vs Mendoza",
+    "tweet": "https://x.com/thefightdocket/status/2129491440564621422",
+    "card": "",
+    "posted_at": "2026-12-06"
   }
 }

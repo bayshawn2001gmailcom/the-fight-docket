@@ -272,5 +272,46 @@
       "time"
     ],
     "logged_at": "2026-12-05"
+  },
+  {
+    "fight": "Conah Walker vs Alexis Rocha",
+    "event": "Conah Walker vs. Alexis Rocha",
+    "missing": [
+      "time"
+    ],
+    "logged_at": "2026-12-06"
+  },
+  {
+    "fight": "David Benavidez vs Michal Cieslak",
+    "event": "Benavidez vs Cieslak",
+    "missing": [
+      "time"
+    ],
+    "logged_at": "2026-12-06"
+  },
+  {
+    "fight": "Vergil Ortiz Jnr vs Brian Mendoza",
+    "event": "Ortiz Jnr vs Mendoza",
+    "missing": [
+      "winner photo"
+    ],
+    "logged_at": "2026-12-06"
+  },
+  {
+    "fight": "Marco Romero vs Cruse Stewart",
+    "event": "Romero vs Stewart",
+    "missing": [
+      "time"
+    ],
+    "logged_at": "2026-12-06"
+  },
+  {
+    "fight": "Galal Yafai vs Eduardo Ajito",
+    "event": "Yafai vs Ajito",
+    "missing": [
+      "round",
+      "time"
+    ],
+    "logged_at": "2026-12-06"
   }
 ]
