@@ -42,7 +42,7 @@ THU DEC 10 (DAZN)
 🥊 Justis Huni vs. Jeamie Tshikeva — vacant Commonwealth heavyweight title, Cardiff
 
 FRI DEC 11 (Netflix)
-🥊 Tyson Fury vs. Anthony Joshua — vacant WBA super heavyweight title, Principality Stadium, Cardiff. Ring walk 1 a.m. UK / 8 p.m. ET
+🥊 Tyson Fury vs. Anthony Joshua — vacant WBA (Super) heavyweight title, Principality Stadium, Cardiff. Ring walk 1 a.m. UK / 8 p.m. ET
 🥊 Deontay Wilder vs. Martin Bakole — co-main event
 
 SAT DEC 12 (Paramount+)
@@ -55,8 +55,8 @@ Full schedule in this week's Fight Docket. Link in bio.
 
 Weekend preview 🥊
 
-Friday night in Cardiff: Tyson Fury (36-2-1, 25 KOs) and Anthony Joshua (30-4, 27 KOs) finally fight, for the vacant WBA super heavyweight title, live on Netflix. Ten years of failed talks end with a 1 a.m. ring walk at Principality Stadium. Wilder vs. Bakole is the co-main.
+Friday night in Cardiff: Tyson Fury (36-2-1, 25 KOs) and Anthony Joshua (30-4, 27 KOs) finally fight, for the vacant WBA (Super) heavyweight title, live on Netflix. Ten years of failed talks end with a 1 a.m. ring walk at Principality Stadium. Wilder vs. Bakole is the co-main.
 
-Saturday in Las Vegas: Charles Oliveira defends the BMF title against Diego Lopes at UFC 335, 9 p.m. ET on Paramount+, with Alex Pereira vs. Sergei Pavlovich in the co-main. Same day on DAZN, Dmitry Bivol defends his light heavyweight titles against Callum Smith.
+Saturday in Las Vegas: Charles Oliveira defends the BMF title against Diego Lopes at UFC 335, 9 p.m. ET on Paramount+, with Alex Pereira vs. Sergei Pavlovich in the co-main. Same day on DAZN, Dmitry Bivol defends the unified light heavyweight titles against Callum Smith in Yekaterinburg.
 
 Who are you picking? Drop it in the comments.
