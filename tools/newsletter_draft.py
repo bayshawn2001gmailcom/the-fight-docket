@@ -73,7 +73,7 @@ GEMINI_MODELS = ["gemini-2.5-pro", "gemini-2.5-flash", "gemini-2.0-flash"]
 def firecrawl_scrape(url: str) -> str:
     try:
         resp = requests.post(
-            "https://api.firecrawl.dev/v1/scrape",
+            "https://api.firecrawl.dev/v2/scrape",
             json={
                 "url": url,
                 "formats": ["markdown"],
