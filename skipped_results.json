@@ -362,5 +362,21 @@
       "time"
     ],
     "logged_at": "2026-12-06"
+  },
+  {
+    "fight": "Martin Bakole vs Deontay Wilder",
+    "event": "Tyson Fury vs. Anthony Joshua",
+    "missing": [
+      "time"
+    ],
+    "logged_at": "2026-12-12"
+  },
+  {
+    "fight": "Michael Essomba vs Da\u2019Mazion Vanhouter",
+    "event": "Tyson Fury vs. Anthony Joshua",
+    "missing": [
+      "winner photo"
+    ],
+    "logged_at": "2026-12-12"
   }
 ]
