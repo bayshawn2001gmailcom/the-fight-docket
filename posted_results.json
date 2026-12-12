@@ -709,5 +709,23 @@
     "tweet": "https://x.com/thefightdocket/status/2129541574854050082",
     "card": "",
     "posted_at": "2026-12-06"
+  },
+  "fury-vs-joshua--tyson-fury-vs-anthony-joshua": {
+    "winner": "Anthony Joshua",
+    "loser": "Tyson Fury",
+    "method": "Decision (Majority)",
+    "event": "Tyson Fury vs. Anthony Joshua",
+    "tweet": "https://x.com/thefightdocket/status/2131773622805012727",
+    "card": "/home/runner/work/the-fight-docket/the-fight-docket/instagram_content/live_result_20261212_fury-vs-joshua--tyson-fury-vs-anthony-joshua.png",
+    "posted_at": "2026-12-12"
+  },
+  "essomba-vs-vanhouter--tyson-fury-vs-anthony-joshua": {
+    "winner": "Michael Essomba",
+    "loser": "Da\u2019Mazion Vanhouter",
+    "method": "Decision (Unanimous)",
+    "event": "Tyson Fury vs. Anthony Joshua",
+    "tweet": "https://x.com/thefightdocket/status/2131773752186692042",
+    "card": "",
+    "posted_at": "2026-12-12"
   }
 }
