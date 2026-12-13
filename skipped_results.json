@@ -378,5 +378,45 @@
       "winner photo"
     ],
     "logged_at": "2026-12-12"
+  },
+  {
+    "fight": "George Liddard vs Michel Soro",
+    "event": "Monte Carlo Showdown VII",
+    "missing": [
+      "time"
+    ],
+    "logged_at": "2026-12-13"
+  },
+  {
+    "fight": "Hebert Conceicao Sousa vs Isaias Lucero",
+    "event": "ProBox TV Championship Series",
+    "missing": [
+      "time"
+    ],
+    "logged_at": "2026-12-13"
+  },
+  {
+    "fight": "Erislandy Lara vs Tim Tszyu",
+    "event": "Tim Tszyu vs. Erislandy Lara",
+    "missing": [
+      "time"
+    ],
+    "logged_at": "2026-12-13"
+  },
+  {
+    "fight": "Jermell Charlo vs Brock Jarvis",
+    "event": "Tim Tszyu vs. Erislandy Lara undercard",
+    "missing": [
+      "time"
+    ],
+    "logged_at": "2026-12-13"
+  },
+  {
+    "fight": "Liam Wilson vs Elnur Samedov",
+    "event": "Tim Tszyu vs. Erislandy Lara undercard",
+    "missing": [
+      "time"
+    ],
+    "logged_at": "2026-12-13"
   }
 ]
