@@ -727,5 +727,14 @@
     "tweet": "https://x.com/thefightdocket/status/2131773752186692042",
     "card": "",
     "posted_at": "2026-12-12"
+  },
+  "bivol-vs-smith--dmitry-bivol-vs-callum-smith": {
+    "winner": "Dmitry Bivol",
+    "loser": "Callum Smith",
+    "method": "Decision (Unanimous)",
+    "event": "Dmitry Bivol vs. Callum Smith",
+    "tweet": "https://x.com/thefightdocket/status/2132113111712735582",
+    "card": "/home/runner/work/the-fight-docket/the-fight-docket/instagram_content/live_result_20261213_bivol-vs-smith--dmitry-bivol-vs-callum-smith.png",
+    "posted_at": "2026-12-13"
   }
 }
