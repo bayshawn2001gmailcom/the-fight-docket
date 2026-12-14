@@ -1,0 +1,4 @@
+# Image Attribution — Dec 14, 2026 Issue
+- `2026-12-14_main_story.jpg`, `2026-12-14_business.jpg`, `2026-12-14_schedule.jpg` — Anthony Joshua at a 2019 press conference, by JazzyJoeyD, CC BY-SA 4.0, via Wikimedia Commons (Anthony_Joshua_in_2019.jpg), cropped to platform-safe ratios (4:5 and tighter). File photo, not from the Dec. 11 Cardiff fight.
+- `2026-12-14_intro.jpg`, `2026-12-14_legal.jpg`, `2026-12-14_sources.jpg` — generated arena/courtroom/press-row art, no fighter faces (carried from earlier drafts, intro cropped to 1.91:1).
+PHOTO NEEDED: Diego Lopes, Charles Oliveira, Alex Pereira, Erislandy Lara, Tim Tszyu, Dmitry Bivol, Callum Smith, Martin Bakole, Deontay Wilder, Tyson Fury, Devin Haney, Liam Paro, Anthony Cacace, Nick Ball, Jarrell Miller, Tony Yoka. No freely licensed photo was staged for them in this draft.
