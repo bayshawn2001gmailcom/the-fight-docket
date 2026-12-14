@@ -466,5 +466,47 @@
       "time"
     ],
     "logged_at": "2026-12-13"
+  },
+  {
+    "fight": "George Liddard vs Michel Soro",
+    "event": "Michel Soro vs. George Liddard",
+    "missing": [
+      "time"
+    ],
+    "logged_at": "2026-12-14"
+  },
+  {
+    "fight": "Hebert Conceicao Sousa vs Isaias Lucero",
+    "event": "Hebert Conceicao Sousa vs. Isaias Lucero",
+    "missing": [
+      "time"
+    ],
+    "logged_at": "2026-12-14"
+  },
+  {
+    "fight": "Erislandy Lara vs Tim Tszyu",
+    "event": "Tim Tszyu vs. Erislandy Lara",
+    "missing": [
+      "time"
+    ],
+    "logged_at": "2026-12-14"
+  },
+  {
+    "fight": "Jermell Charlo vs Brock Jarvis",
+    "event": "",
+    "missing": [
+      "event",
+      "time"
+    ],
+    "logged_at": "2026-12-14"
+  },
+  {
+    "fight": "Liam Wilson vs Elnur Samedov",
+    "event": "",
+    "missing": [
+      "event",
+      "time"
+    ],
+    "logged_at": "2026-12-14"
   }
 ]
