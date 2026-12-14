@@ -1,53 +1,49 @@
-# Dec 7, 2026 Issue — Social Posts (STAGED FOR APPROVAL — nothing posted)
+# Dec 14, 2026 Issue — Social Posts (STAGED FOR APPROVAL — nothing posted)
 
 ## Monday X Thread (6 tweets)
 
 **Tweet 1:**
-On Saturday in Riyadh, Roman Kopylov beat Israel Adesanya on three days' notice. 49-46, 48-47, 48-47. Adesanya has now lost five straight and has not won a fight since April 2023. Five straight is not a slump. It is the answer.
+On Friday in Cardiff, Anthony Joshua beat Tyson Fury. 116-112, 116-112, 114-114. Three-time heavyweight champion. Ten years of waiting, settled in 12 rounds of clinching. Do not run it back.
 
 **Tweet 2:**
-The numbers from Riyadh:
+The numbers from Cardiff:
 
-Adesanya outlanded Kopylov 114-76 in significant strikes — and still lost. Kopylov landed the damage, staggered him in the fourth, and took him down in the fifth.
+74,075 fans. A 1 a.m. ring walk. Boos by the championship rounds.
 
-Kopylov: 17-5, three straight wins, $100,000 Performance of the Night bonus. On three days' notice.
+Joshua is 31-4. Fury is 36-3-1, with three losses in his last five. There is no rematch clause. The rivalry is settled.
 
 **Tweet 3:**
-Adesanya's old coach told him to retire in March. Adesanya changed camps instead.
+The belt comes with a clock. The WBA wants Joshua to defend against Murat Gassiev within nine months, with a deal done in 45 days.
 
-Strickland, du Plessis, Imavov, Pyfer, Kopylov. Five losses, four finishes against him in his last seven. The Pereira knockout made him a great. Nothing since has added to it.
+Gassiev: "He has a belt, I have a belt, so let there be one champion."
 
 **Tweet 4:**
-Boxing answered back in Glendale: David Benavidez stopped Michal Cieslak at 2:19 of Round 3, dropped him twice, and unified the WBC, WBA and WBO cruiserweight titles.
+Las Vegas answered Cardiff on Saturday. Diego Lopes knocked out Charles Oliveira in 58 seconds to take the BMF title.
 
-33-0, 27 KOs. Then he asked the only question left at cruiserweight: "Where's Jai Opetaia at?"
+Alex Pereira knocked out Sergei Pavlovich at 2:28 of Round 2. Two knockouts, two $100,000 bonuses.
 
 **Tweet 5:**
-The rest of the weekend, by the numbers:
+Sunday in Australia: Erislandy Lara, 43, was down 86-84 on all three cards. Then he knocked Tim Tszyu out cold at 2:48 of Round 10.
 
-McKenna 120-108 on all three cards over Aleksejevs. Azim 120-107 on all three cards over Valenzuela, with a ninth-round knockdown. Garry stopped Amosov at 3:48 of Round 4.
-
-Three cards, three shutouts and a stoppage. No debates.
+Dmitry Bivol won 119-109 twice over Callum Smith. Martin Bakole stopped Deontay Wilder in three.
 
 **Tweet 6:**
-Full issue out Monday in The Fight Docket: the Adesanya verdict, Benavidez with three belts, and Fury vs. Joshua five days out.
+Full issue out Monday in The Fight Docket: the Joshua verdict, the Gassiev clock, and a 58-second BMF knockout.
 
 Subscribe free at thefightdocket.com
 
 ## Wednesday Schedule Card Caption (IG/FB)
 
-The biggest British heavyweight fight in a decade is here. Then the UFC closes its year in Las Vegas.
+Two title fights Saturday. A heavyweight crossroads Sunday.
 
-THU DEC 10 (DAZN)
-🥊 Justis Huni vs. Jeamie Tshikeva — vacant Commonwealth heavyweight title, Cardiff
+SAT DEC 19 (DAZN, 2 p.m. ET)
+🥊 Anthony Cacace vs. Nick Ball — WBA junior lightweight title, Belfast
 
-FRI DEC 11 (Netflix)
-🥊 Tyson Fury vs. Anthony Joshua — vacant WBA (Super) heavyweight title, Principality Stadium, Cardiff. Ring walk 1 a.m. UK / 8 p.m. ET
-🥊 Deontay Wilder vs. Martin Bakole — co-main event
+SAT DEC 19 (DAZN PPV, 8 p.m. ET)
+🥊 Devin Haney vs. Liam Paro — WBO and IBF welterweight unification, San Francisco
 
-SAT DEC 12 (Paramount+)
-🥊 Charles Oliveira vs. Diego Lopes — BMF title, UFC 335, Las Vegas
-🥊 Alex Pereira vs. Sergei Pavlovich
+SUN DEC 20 (DAZN, 2 p.m. ET)
+🥊 Jarrell Miller vs. Tony Yoka — heavyweights, Accra, Ghana
 
 Full schedule in this week's Fight Docket. Link in bio.
 
@@ -55,8 +51,10 @@ Full schedule in this week's Fight Docket. Link in bio.
 
 Weekend preview 🥊
 
-Friday night in Cardiff: Tyson Fury (36-2-1, 25 KOs) and Anthony Joshua (30-4, 27 KOs) finally fight, for the vacant WBA (Super) heavyweight title, live on Netflix. Ten years of failed talks end with a 1 a.m. ring walk at Principality Stadium. Wilder vs. Bakole is the co-main.
+Saturday afternoon in Belfast: Anthony Cacace defends the WBA junior lightweight title against Nick Ball, live on DAZN at 2 p.m. ET.
 
-Saturday in Las Vegas: Charles Oliveira defends the BMF title against Diego Lopes at UFC 335, 9 p.m. ET on Paramount+, with Alex Pereira vs. Sergei Pavlovich in the co-main. Same day on DAZN, Dmitry Bivol defends the unified light heavyweight titles against Callum Smith in Yekaterinburg.
+Saturday night in San Francisco: Devin Haney and Liam Paro unify the WBO and IBF welterweight titles on DAZN PPV at 8 p.m. ET. Two champions, one winner, no excuses.
+
+Sunday in Accra: Jarrell Miller vs. Tony Yoka at heavyweight, 2 p.m. ET on DAZN. Miller is ranked No. 1 by the WBA. Yoka needs the win more.
 
 Who are you picking? Drop it in the comments.
