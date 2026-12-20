@@ -1,52 +1,50 @@
-# Dec 14, 2026 Issue — Social Posts (STAGED FOR APPROVAL — nothing posted)
+# Dec 21, 2026 Issue — Social Posts (STAGED FOR APPROVAL — nothing posted)
 
 ## Monday X Thread (6 tweets)
 
 **Tweet 1:**
-In the early hours of Saturday in Cardiff, Anthony Joshua beat Tyson Fury. 116-112, 116-112, 114-114. Three-time heavyweight champion. Ten years of waiting, settled in 12 rounds of clinching. Do not run it back.
+Devin Haney beat Liam Paro 119-108, 118-109, 117-110 in San Francisco. Two belts at welterweight, one knockdown, zero doubt. He owns half the division now. The other half gets settled in February.
 
 **Tweet 2:**
-The numbers from Cardiff:
+The fifth round told the fight. Haney dropped Paro with a counter right uppercut, outlanded him all night, and connected at 31% to Paro's 15%.
 
-74,075 fans. A 1 a.m. ring walk. Boos late in the fight.
-
-Joshua is 31-4. Fury is 36-3-1, with three losses in his last five. There is no rematch clause. The rivalry is settled.
+Haney is 34-0. Paro falls to 28-2.
 
 **Tweet 3:**
-The belt comes with a clock. The WBA wants Joshua to defend against Murat Gassiev within nine months, with a deal done in 45 days.
+Haney called for the Ryan Garcia vs. Teofimo Lopez winner in the ring. Garcia holds the WBC belt. Lopez holds the WBA belt.
 
-Gassiev: "He has a belt, I have a belt, so let there be one champion."
+Four belts, one ring, no voluntary defense in between. That is the only next fight.
 
 **Tweet 4:**
-Las Vegas answered Cardiff on Saturday. Diego Lopes knocked out Charles Oliveira in 58 seconds to take the BMF title.
+16 seconds. Taylor Lapilus knocked out Mitch McKee at 0:16 of Round 1 to win the inaugural PFL bantamweight title in Lyon.
 
-Alex Pereira knocked out Sergei Pavlovich at 2:28 of Round 2. Two knockouts, two $100,000 bonuses.
+12 stoppages in 14 fights. A record night to close the PFL year.
 
 **Tweet 5:**
-Sunday in Australia: Erislandy Lara, 43, was down 86-84 on all three cards. Then he knocked Tim Tszyu out cold at 2:48 of Round 10.
+Sunday in Accra: Tony Yoka dropped Jarrell Miller in Round 1. Miller got up and knocked Yoka out at 2:13 of Round 4.
 
-Dmitry Bivol beat Callum Smith on all three cards. Martin Bakole stopped Deontay Wilder in three.
+Miller weighed 312.5 pounds. He is 29-1-2 and talking title shots again.
 
 **Tweet 6:**
-Full issue out Monday in The Fight Docket: the Joshua verdict, the Gassiev clock, and a 58-second BMF knockout.
+Full issue out Monday in The Fight Docket: the Haney verdict, a 16-second title fight in Lyon, and Miller off the canvas in Accra.
 
-Subscribe free at thefightdocket.com
+Subscribe free at https://www.thefightdocket.com/
 
 ## Wednesday Schedule Card Caption (IG/FB)
 
-Three title fights Saturday. Four belts on the line.
+One card carries Christmas week. Five title fights ride on it.
 
-SAT DEC 19 (DAZN, 2 p.m. ET)
-🥊 Anthony Cacace vs. Nick Ball — WBA junior lightweight title, Belfast
+THU DEC 24 (DAZN PPV + Prime Video PPV, main card 2 p.m. ET)
+🥊 Jake Paul vs. Cedric Doumbe — cruiserweight, 8 rounds, Dubai
 
-SAT DEC 19 (DAZN PPV, 8 p.m. ET)
-🥊 Devin Haney vs. Liam Paro — WBO and IBF welterweight unification, San Francisco
+THU DEC 24 (Dubai)
+🥊 Chantelle Cameron vs. Mikaela Mayer — WBO, WBA and WBC women's junior middleweight titles, rematch
 
-SAT DEC 19 (PFL Lyon)
-🥊 Taylor Lapilus vs. Mitch McKee — inaugural PFL bantamweight title
+THU DEC 24 (Dubai)
+🥊 Tammara Thibeault vs. Melinda Watpool — WBO and IBF women's middleweight titles
 
-SUN DEC 20 (DAZN, 2 p.m. ET)
-🥊 Jarrell Miller vs. Tony Yoka — heavyweights, Accra, Ghana
+THU DEC 24 (Dubai)
+🥊 Skye Nicolson, Mizuki Hiruta and Yokasta Valle all defend world titles on the undercard
 
 Full schedule in this week's Fight Docket. Subscribe free at https://www.thefightdocket.com/ (link in bio on Instagram).
 
@@ -54,10 +52,10 @@ Full schedule in this week's Fight Docket. Subscribe free at https://www.thefigh
 
 Weekend preview 🥊
 
-Saturday evening in Belfast: Anthony Cacace defends the WBA junior lightweight title against Nick Ball, live on DAZN at 2 p.m. ET.
+Christmas Eve in Dubai is the weekend, a day early. Jake Paul returns for the first time since the Joshua knockout, against former kickboxing champion Cedric Doumbe over eight rounds at cruiserweight, 2 p.m. ET on DAZN PPV and Prime Video PPV.
 
-Saturday in San Francisco: Devin Haney and Liam Paro unify the WBO and IBF welterweight titles on DAZN PPV at 8 p.m. ET. Two champions, one winner, no excuses.
+The real titles sit underneath it: Chantelle Cameron and Mikaela Mayer run back their junior middleweight unification, and Tammara Thibeault, Skye Nicolson, Mizuki Hiruta and Yokasta Valle all defend belts on one card.
 
-Sunday in Accra: Jarrell Miller vs. Tony Yoka at heavyweight, 2 p.m. ET on DAZN. Miller is ranked No. 1 by the WBA. Yoka needs the win more.
+Friday through Sunday is quiet on the verified schedule, so the Paul-Doumbe fallout carries the weekend. Does a win over Doumbe buy Paul anything at cruiserweight? Drop your pick in the comments.
 
-Who are you picking? Drop it in the comments. Subscribe free at https://www.thefightdocket.com/ (link in bio on Instagram).
+Subscribe free at https://www.thefightdocket.com/ (link in bio on Instagram).
