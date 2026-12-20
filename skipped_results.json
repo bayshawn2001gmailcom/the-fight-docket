@@ -646,5 +646,22 @@
       "time"
     ],
     "logged_at": "2026-12-20"
+  },
+  {
+    "fight": "Anthony Cacace vs Nick Ball",
+    "event": "Anthony Cacace vs. Nick Ball",
+    "missing": [
+      "winner photo"
+    ],
+    "logged_at": "2026-12-20"
+  },
+  {
+    "fight": "Lewis Crocker vs Owen Cooper",
+    "event": "",
+    "missing": [
+      "event",
+      "time"
+    ],
+    "logged_at": "2026-12-20"
   }
 ]
