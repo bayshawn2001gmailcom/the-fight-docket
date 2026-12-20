@@ -588,5 +588,38 @@
       "time"
     ],
     "logged_at": "2026-12-19"
+  },
+  {
+    "fight": "Devin Haney vs Liam Paro",
+    "event": "",
+    "missing": [
+      "event"
+    ],
+    "logged_at": "2026-12-20"
+  },
+  {
+    "fight": "Brian Norman Jnr vs Abel Ramos",
+    "event": "",
+    "missing": [
+      "event"
+    ],
+    "logged_at": "2026-12-20"
+  },
+  {
+    "fight": "Anthony Cacace vs Nick Ball",
+    "event": "",
+    "missing": [
+      "event"
+    ],
+    "logged_at": "2026-12-20"
+  },
+  {
+    "fight": "Lewis Crocker vs Owen Cooper",
+    "event": "",
+    "missing": [
+      "event",
+      "time"
+    ],
+    "logged_at": "2026-12-20"
   }
 ]
