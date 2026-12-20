@@ -736,5 +736,23 @@
     "tweet": "https://x.com/thefightdocket/status/2132113111712735582",
     "card": "/home/runner/work/the-fight-docket/the-fight-docket/instagram_content/live_result_20261213_bivol-vs-smith--dmitry-bivol-vs-callum-smith.png",
     "posted_at": "2026-12-13"
+  },
+  "haney-vs-paro--devin-haney-vs-liam-paro": {
+    "winner": "Devin Haney",
+    "loser": "Liam Paro",
+    "method": "Decision (Unanimous)",
+    "event": "Devin Haney vs. Liam Paro",
+    "tweet": "https://x.com/thefightdocket/status/2134672422833967602",
+    "card": "/home/runner/work/the-fight-docket/the-fight-docket/instagram_content/live_result_20261220_haney-vs-paro--devin-haney-vs-liam-paro.png",
+    "posted_at": "2026-12-20"
+  },
+  "ball-vs-cacace--anthony-cacace-vs-nick-ball": {
+    "winner": "Anthony Cacace",
+    "loser": "Nick Ball",
+    "method": "Decision (Unanimous)",
+    "event": "Anthony Cacace vs. Nick Ball",
+    "tweet": "https://x.com/thefightdocket/status/2134672444686323748",
+    "card": "",
+    "posted_at": "2026-12-20"
   }
 }
