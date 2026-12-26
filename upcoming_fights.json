@@ -1,58 +1,52 @@
 {
-  "crawled_at": "2026-12-19T01:49:57.527603Z",
+  "crawled_at": "2026-12-26T02:42:48.118170Z",
   "ufc": [
-    {
-      "event": "UFC 335",
-      "main_fight": "Oliveira vs Lopes",
-      "date": "2026-12-12",
-      "location": "T-Mobile Arena, Las Vegas, NV, United States"
-    },
     {
       "event": "UFC Fight Night",
       "main_fight": "Rodriguez vs Garcia",
-      "date": "2027-01-16",
+      "date": "Sat, Jan 16 / 8:00 PM EST",
       "location": "American Airlines Center, Dallas, TX, United States"
     },
     {
       "event": "UFC Fight Night",
       "main_fight": "Brady vs Bonfim",
-      "date": "2027-01-23",
+      "date": "Sat, Jan 23 / 8:00 PM EST",
       "location": "Meta APEX, Las Vegas, NV, United States"
     },
     {
-      "event": "UFC Fight Night",
+      "event": "UFC 336",
       "main_fight": "Van vs Kape",
-      "date": "2027-01-30",
-      "location": "Scotiabank Arena, Toronto, Canada"
+      "date": "Sat, Jan 30 / 8:00 PM EST",
+      "location": "Scotiabank Arena, TorontoON, Canada"
     },
     {
       "event": "UFC Fight Night",
       "main_fight": "Salkilld vs Saint Denis",
-      "date": "2027-02-06",
-      "location": "Afterpay Arena, Sydney Olympic Park, NSW, Australia"
+      "date": "Sat, Feb 6 / 8:00 PM EST",
+      "location": "Afterpay Arena, Sydney Olympic ParkNSW, Australia"
     },
     {
       "event": "UFC Fight Night",
       "main_fight": "Pyfer vs Nickal",
-      "date": "2027-02-13",
+      "date": "Sat, Feb 13 / 8:00 PM EST",
       "location": "Rocket Arena, Cleveland, OH, United States"
     },
     {
-      "event": "UFC Fight Night",
+      "event": "UFC 337",
       "main_fight": "Strickland vs Imavov 2",
-      "date": "2027-02-20",
+      "date": "Sat, Feb 20 / 8:00 PM EST",
       "location": "Kia Center, Orlando, FL, United States"
     },
     {
       "event": "UFC Fight Night",
       "main_fight": "TBD vs TBD",
-      "date": "2027-02-27",
+      "date": "Sat, Feb 27 / 8:00 PM EST",
       "location": "Meta APEX, Las Vegas, NV, United States"
     },
     {
       "event": "UFC Fight Night",
       "main_fight": "TBD vs TBD",
-      "date": "2027-03-06",
+      "date": "Sat, Mar 6 / 8:00 PM EST",
       "location": "Meta APEX, Las Vegas, NV, United States"
     }
   ],
