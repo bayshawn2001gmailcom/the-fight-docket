@@ -715,5 +715,13 @@
       "time"
     ],
     "logged_at": "2026-12-26"
+  },
+  {
+    "fight": "C\u00e9dric Doumb\u00e9 vs Jake Paul",
+    "event": "Jake Paul vs. C\u00e9dric Doumb\u00e9",
+    "missing": [
+      "time"
+    ],
+    "logged_at": "2026-12-26"
   }
 ]
