@@ -663,5 +663,49 @@
       "time"
     ],
     "logged_at": "2026-12-20"
+  },
+  {
+    "fight": "C\u00e9dric Doumb\u00e9 vs Jake Paul",
+    "event": "Jake Paul vs. C\u00e9dric Doumb\u00e9",
+    "missing": [
+      "time"
+    ],
+    "logged_at": "2026-12-26"
+  },
+  {
+    "fight": "Chantelle Cameron vs Mikaela Mayer",
+    "event": "Chantelle Cameron vs. Mikaela Mayer II",
+    "missing": [
+      "winner photo"
+    ],
+    "logged_at": "2026-12-26"
+  },
+  {
+    "fight": "Mizuki Hiruta vs Stephanie Silva",
+    "event": "",
+    "missing": [
+      "event",
+      "round",
+      "time"
+    ],
+    "logged_at": "2026-12-26"
+  },
+  {
+    "fight": "Tamm Thibeault vs Melinda Watpool",
+    "event": "",
+    "missing": [
+      "event",
+      "round",
+      "time"
+    ],
+    "logged_at": "2026-12-26"
+  },
+  {
+    "fight": "Skye Nicolson vs Narymane Benloucif Berche",
+    "event": "",
+    "missing": [
+      "event"
+    ],
+    "logged_at": "2026-12-26"
   }
 ]
