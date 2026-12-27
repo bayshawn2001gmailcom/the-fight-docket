@@ -673,5 +673,95 @@
     "tweet": "https://x.com/thefightdocket/status/2121865874365657337",
     "card": "",
     "posted_at": "2026-11-15"
+  },
+  "massey-vs-tabiti--zuffa-boxing-14": {
+    "winner": "Andrew Tabiti",
+    "loser": "Jack Massey",
+    "method": "Decision (Unanimous)",
+    "event": "Zuffa Boxing 14",
+    "tweet": "https://x.com/thefightdocket/status/2129137297312366923",
+    "card": "",
+    "posted_at": "2026-12-05"
+  },
+  "aleksejevs-vs-mckenna--zuffa-boxing-14": {
+    "winner": "Aaron McKenna",
+    "loser": "Jevgenis Aleksejevs",
+    "method": "Decision (Unanimous)",
+    "event": "Zuffa Boxing 14",
+    "tweet": "https://x.com/thefightdocket/status/2129209105814286842",
+    "card": "",
+    "posted_at": "2026-12-05"
+  },
+  "jnr-vs-mendoza--ortiz-jnr-vs-mendoza": {
+    "winner": "Vergil Ortiz Jnr",
+    "loser": "Brian Mendoza",
+    "method": "Decision (Majority)",
+    "event": "Ortiz Jnr vs Mendoza",
+    "tweet": "https://x.com/thefightdocket/status/2129491440564621422",
+    "card": "",
+    "posted_at": "2026-12-06"
+  },
+  "pineiro-vs-vazquez--litzy-vazquez-vs-stephanie-pineiro": {
+    "winner": "Stephanie Pineiro",
+    "loser": "Litzy Vazquez",
+    "method": "Decision (Unanimous)",
+    "event": "Litzy Vazquez vs. Stephanie Pineiro",
+    "tweet": "https://x.com/thefightdocket/status/2129541574854050082",
+    "card": "",
+    "posted_at": "2026-12-06"
+  },
+  "fury-vs-joshua--tyson-fury-vs-anthony-joshua": {
+    "winner": "Anthony Joshua",
+    "loser": "Tyson Fury",
+    "method": "Decision (Majority)",
+    "event": "Tyson Fury vs. Anthony Joshua",
+    "tweet": "https://x.com/thefightdocket/status/2131773622805012727",
+    "card": "/home/runner/work/the-fight-docket/the-fight-docket/instagram_content/live_result_20261212_fury-vs-joshua--tyson-fury-vs-anthony-joshua.png",
+    "posted_at": "2026-12-12"
+  },
+  "essomba-vs-vanhouter--tyson-fury-vs-anthony-joshua": {
+    "winner": "Michael Essomba",
+    "loser": "Da\u2019Mazion Vanhouter",
+    "method": "Decision (Unanimous)",
+    "event": "Tyson Fury vs. Anthony Joshua",
+    "tweet": "https://x.com/thefightdocket/status/2131773752186692042",
+    "card": "",
+    "posted_at": "2026-12-12"
+  },
+  "bivol-vs-smith--dmitry-bivol-vs-callum-smith": {
+    "winner": "Dmitry Bivol",
+    "loser": "Callum Smith",
+    "method": "Decision (Unanimous)",
+    "event": "Dmitry Bivol vs. Callum Smith",
+    "tweet": "https://x.com/thefightdocket/status/2132113111712735582",
+    "card": "/home/runner/work/the-fight-docket/the-fight-docket/instagram_content/live_result_20261213_bivol-vs-smith--dmitry-bivol-vs-callum-smith.png",
+    "posted_at": "2026-12-13"
+  },
+  "haney-vs-paro--devin-haney-vs-liam-paro": {
+    "winner": "Devin Haney",
+    "loser": "Liam Paro",
+    "method": "Decision (Unanimous)",
+    "event": "Devin Haney vs. Liam Paro",
+    "tweet": "https://x.com/thefightdocket/status/2134672422833967602",
+    "card": "/home/runner/work/the-fight-docket/the-fight-docket/instagram_content/live_result_20261220_haney-vs-paro--devin-haney-vs-liam-paro.png",
+    "posted_at": "2026-12-20"
+  },
+  "ball-vs-cacace--anthony-cacace-vs-nick-ball": {
+    "winner": "Anthony Cacace",
+    "loser": "Nick Ball",
+    "method": "Decision (Unanimous)",
+    "event": "Anthony Cacace vs. Nick Ball",
+    "tweet": "https://x.com/thefightdocket/status/2134672444686323748",
+    "card": "",
+    "posted_at": "2026-12-20"
+  },
+  "cameron-vs-mayer--chantelle-cameron-vs-mikaela-mayer-ii": {
+    "winner": "Chantelle Cameron",
+    "loser": "Mikaela Mayer",
+    "method": "Decision (Unanimous)",
+    "event": "Chantelle Cameron vs. Mikaela Mayer II",
+    "tweet": "https://x.com/thefightdocket/status/2136720121922015418",
+    "card": "",
+    "posted_at": "2026-12-26"
   }
 }

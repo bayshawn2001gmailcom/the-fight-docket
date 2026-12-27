@@ -105,5 +105,623 @@
       "event"
     ],
     "logged_at": "2026-11-15"
+  },
+  {
+    "fight": "Agit Kabayel vs Nelson Hysa",
+    "event": "",
+    "missing": [
+      "event",
+      "time"
+    ],
+    "logged_at": "2026-11-29"
+  },
+  {
+    "fight": "Aloys Junior vs Artur Mann",
+    "event": "",
+    "missing": [
+      "event",
+      "time"
+    ],
+    "logged_at": "2026-11-29"
+  },
+  {
+    "fight": "Emanuel Odiase vs Mike Perez",
+    "event": "",
+    "missing": [
+      "event"
+    ],
+    "logged_at": "2026-11-29"
+  },
+  {
+    "fight": "Andy Cruz vs Artur Subkhankulov",
+    "event": "",
+    "missing": [
+      "event"
+    ],
+    "logged_at": "2026-11-29"
+  },
+  {
+    "fight": "Agit Kabayel vs Nelson Hysa",
+    "event": "",
+    "missing": [
+      "event",
+      "time"
+    ],
+    "logged_at": "2026-11-29"
+  },
+  {
+    "fight": "Aloys Junior vs Artur Mann",
+    "event": "",
+    "missing": [
+      "event",
+      "time"
+    ],
+    "logged_at": "2026-11-29"
+  },
+  {
+    "fight": "Emanuel Odiase vs Mike Perez",
+    "event": "",
+    "missing": [
+      "event"
+    ],
+    "logged_at": "2026-11-29"
+  },
+  {
+    "fight": "Andy Cruz vs Artur Subkhankulov",
+    "event": "",
+    "missing": [
+      "event"
+    ],
+    "logged_at": "2026-11-29"
+  },
+  {
+    "fight": "Agit Kabayel vs Nelson Hysa",
+    "event": "Agit Kabayel vs. Nelson Hysa",
+    "missing": [
+      "time"
+    ],
+    "logged_at": "2026-11-29"
+  },
+  {
+    "fight": "Aloys Junior vs Artur Mann",
+    "event": "Agit Kabayel vs. Nelson Hysa",
+    "missing": [
+      "time"
+    ],
+    "logged_at": "2026-11-29"
+  },
+  {
+    "fight": "Adam Azim vs Gabriel Valenzuela",
+    "event": "",
+    "missing": [
+      "event"
+    ],
+    "logged_at": "2026-12-05"
+  },
+  {
+    "fight": "Aaron McKenna vs Jevgenis Aleksejevs",
+    "event": "",
+    "missing": [
+      "event"
+    ],
+    "logged_at": "2026-12-05"
+  },
+  {
+    "fight": "Frazer Clarke vs Dan Garber",
+    "event": "",
+    "missing": [
+      "event",
+      "time"
+    ],
+    "logged_at": "2026-12-05"
+  },
+  {
+    "fight": "Andrew Tabiti vs Jack Massey",
+    "event": "Zuffa Boxing 14",
+    "missing": [
+      "winner photo"
+    ],
+    "logged_at": "2026-12-05"
+  },
+  {
+    "fight": "Adam Azim vs Gabriel Valenzuela",
+    "event": "",
+    "missing": [
+      "event"
+    ],
+    "logged_at": "2026-12-05"
+  },
+  {
+    "fight": "Aaron McKenna vs Jevgenis Aleksejevs",
+    "event": "",
+    "missing": [
+      "event"
+    ],
+    "logged_at": "2026-12-05"
+  },
+  {
+    "fight": "Frazer Clarke vs Dan Garber",
+    "event": "",
+    "missing": [
+      "event",
+      "time"
+    ],
+    "logged_at": "2026-12-05"
+  },
+  {
+    "fight": "Adam Azim vs Gabriel Valenzuela",
+    "event": "",
+    "missing": [
+      "event"
+    ],
+    "logged_at": "2026-12-05"
+  },
+  {
+    "fight": "Aaron McKenna vs Jevgenis Aleksejevs",
+    "event": "Zuffa Boxing 14",
+    "missing": [
+      "winner photo"
+    ],
+    "logged_at": "2026-12-05"
+  },
+  {
+    "fight": "Frazer Clarke vs Dan Garber",
+    "event": "",
+    "missing": [
+      "event",
+      "time"
+    ],
+    "logged_at": "2026-12-05"
+  },
+  {
+    "fight": "Conah Walker vs Alexis Rocha",
+    "event": "Conah Walker vs. Alexis Rocha",
+    "missing": [
+      "time"
+    ],
+    "logged_at": "2026-12-06"
+  },
+  {
+    "fight": "David Benavidez vs Michal Cieslak",
+    "event": "Benavidez vs Cieslak",
+    "missing": [
+      "time"
+    ],
+    "logged_at": "2026-12-06"
+  },
+  {
+    "fight": "Vergil Ortiz Jnr vs Brian Mendoza",
+    "event": "Ortiz Jnr vs Mendoza",
+    "missing": [
+      "winner photo"
+    ],
+    "logged_at": "2026-12-06"
+  },
+  {
+    "fight": "Marco Romero vs Cruse Stewart",
+    "event": "Romero vs Stewart",
+    "missing": [
+      "time"
+    ],
+    "logged_at": "2026-12-06"
+  },
+  {
+    "fight": "Galal Yafai vs Eduardo Ajito",
+    "event": "Yafai vs Ajito",
+    "missing": [
+      "round",
+      "time"
+    ],
+    "logged_at": "2026-12-06"
+  },
+  {
+    "fight": "Conah Walker vs Alexis Rocha",
+    "event": "Conah Walker vs. Alexis Rocha",
+    "missing": [
+      "time"
+    ],
+    "logged_at": "2026-12-06"
+  },
+  {
+    "fight": "David Benavidez vs Michal Cieslak",
+    "event": "David Benavidez vs. Micha\u0142 Cie\u015blak",
+    "missing": [
+      "time"
+    ],
+    "logged_at": "2026-12-06"
+  },
+  {
+    "fight": "Stephanie Pineiro vs Litzy Vazquez",
+    "event": "Litzy Vazquez vs. Stephanie Pineiro",
+    "missing": [
+      "winner photo"
+    ],
+    "logged_at": "2026-12-06"
+  },
+  {
+    "fight": "Marco Romero vs Cruse Stewart",
+    "event": "",
+    "missing": [
+      "event",
+      "time"
+    ],
+    "logged_at": "2026-12-06"
+  },
+  {
+    "fight": "Conah Walker vs Alexis Rocha",
+    "event": "Conah Walker vs. Alexis Rocha",
+    "missing": [
+      "time"
+    ],
+    "logged_at": "2026-12-06"
+  },
+  {
+    "fight": "David Benavidez vs Michal Cieslak",
+    "event": "David Benavidez vs. Micha\u0142 Cie\u015blak",
+    "missing": [
+      "time"
+    ],
+    "logged_at": "2026-12-06"
+  },
+  {
+    "fight": "Martin Bakole vs Deontay Wilder",
+    "event": "Tyson Fury vs. Anthony Joshua",
+    "missing": [
+      "time"
+    ],
+    "logged_at": "2026-12-12"
+  },
+  {
+    "fight": "Michael Essomba vs Da\u2019Mazion Vanhouter",
+    "event": "Tyson Fury vs. Anthony Joshua",
+    "missing": [
+      "winner photo"
+    ],
+    "logged_at": "2026-12-12"
+  },
+  {
+    "fight": "George Liddard vs Michel Soro",
+    "event": "Monte Carlo Showdown VII",
+    "missing": [
+      "time"
+    ],
+    "logged_at": "2026-12-13"
+  },
+  {
+    "fight": "Hebert Conceicao Sousa vs Isaias Lucero",
+    "event": "ProBox TV Championship Series",
+    "missing": [
+      "time"
+    ],
+    "logged_at": "2026-12-13"
+  },
+  {
+    "fight": "Erislandy Lara vs Tim Tszyu",
+    "event": "Tim Tszyu vs. Erislandy Lara",
+    "missing": [
+      "time"
+    ],
+    "logged_at": "2026-12-13"
+  },
+  {
+    "fight": "Jermell Charlo vs Brock Jarvis",
+    "event": "Tim Tszyu vs. Erislandy Lara undercard",
+    "missing": [
+      "time"
+    ],
+    "logged_at": "2026-12-13"
+  },
+  {
+    "fight": "Liam Wilson vs Elnur Samedov",
+    "event": "Tim Tszyu vs. Erislandy Lara undercard",
+    "missing": [
+      "time"
+    ],
+    "logged_at": "2026-12-13"
+  },
+  {
+    "fight": "George Liddard vs Michel Soro",
+    "event": "Michel Soro vs. George Liddard",
+    "missing": [
+      "time"
+    ],
+    "logged_at": "2026-12-13"
+  },
+  {
+    "fight": "Hebert Conceicao Sousa vs Isaias Lucero",
+    "event": "Hebert Conceicao Sousa vs. Isaias Lucero",
+    "missing": [
+      "time"
+    ],
+    "logged_at": "2026-12-13"
+  },
+  {
+    "fight": "Erislandy Lara vs Tim Tszyu",
+    "event": "Tim Tszyu vs. Erislandy Lara",
+    "missing": [
+      "time"
+    ],
+    "logged_at": "2026-12-13"
+  },
+  {
+    "fight": "Justis Huni vs Jeamie Tshikeva",
+    "event": "Justis Huni vs. Jeamie Tshikeva",
+    "missing": [
+      "time"
+    ],
+    "logged_at": "2026-12-13"
+  },
+  {
+    "fight": "Jermell Charlo vs Brock Jarvis",
+    "event": "Jermell Charlo vs. Brock Jarvis",
+    "missing": [
+      "time"
+    ],
+    "logged_at": "2026-12-13"
+  },
+  {
+    "fight": "Liam Wilson vs Elnur Samedov",
+    "event": "Liam Wilson vs. Elnur Samedov",
+    "missing": [
+      "time"
+    ],
+    "logged_at": "2026-12-13"
+  },
+  {
+    "fight": "George Liddard vs Michel Soro",
+    "event": "Michel Soro vs. George Liddard",
+    "missing": [
+      "time"
+    ],
+    "logged_at": "2026-12-14"
+  },
+  {
+    "fight": "Hebert Conceicao Sousa vs Isaias Lucero",
+    "event": "Hebert Conceicao Sousa vs. Isaias Lucero",
+    "missing": [
+      "time"
+    ],
+    "logged_at": "2026-12-14"
+  },
+  {
+    "fight": "Erislandy Lara vs Tim Tszyu",
+    "event": "Tim Tszyu vs. Erislandy Lara",
+    "missing": [
+      "time"
+    ],
+    "logged_at": "2026-12-14"
+  },
+  {
+    "fight": "Jermell Charlo vs Brock Jarvis",
+    "event": "",
+    "missing": [
+      "event",
+      "time"
+    ],
+    "logged_at": "2026-12-14"
+  },
+  {
+    "fight": "Liam Wilson vs Elnur Samedov",
+    "event": "",
+    "missing": [
+      "event",
+      "time"
+    ],
+    "logged_at": "2026-12-14"
+  },
+  {
+    "fight": "George Liddard vs Michel Soro",
+    "event": "Michel Soro vs. George Liddard",
+    "missing": [
+      "time"
+    ],
+    "logged_at": "2026-12-19"
+  },
+  {
+    "fight": "Hebert Conceicao Sousa vs Isaias Lucero",
+    "event": "Hebert Conceicao Sousa vs. Isaias Lucero",
+    "missing": [
+      "time"
+    ],
+    "logged_at": "2026-12-19"
+  },
+  {
+    "fight": "Erislandy Lara vs Tim Tszyu",
+    "event": "Tim Tszyu vs. Erislandy Lara",
+    "missing": [
+      "time"
+    ],
+    "logged_at": "2026-12-19"
+  },
+  {
+    "fight": "George Liddard vs Michel Soro",
+    "event": "Michel Soro vs. George Liddard",
+    "missing": [
+      "time"
+    ],
+    "logged_at": "2026-12-19"
+  },
+  {
+    "fight": "Hebert Conceicao Sousa vs Isaias Lucero",
+    "event": "Hebert Conceicao Sousa vs. Isaias Lucero",
+    "missing": [
+      "time"
+    ],
+    "logged_at": "2026-12-19"
+  },
+  {
+    "fight": "Erislandy Lara vs Tim Tszyu",
+    "event": "Tim Tszyu vs. Erislandy Lara",
+    "missing": [
+      "time"
+    ],
+    "logged_at": "2026-12-19"
+  },
+  {
+    "fight": "Justis Huni vs Jeamie 'TKV' Tshikeva",
+    "event": "Justis Huni vs. Jeamie Tshikeva",
+    "missing": [
+      "time"
+    ],
+    "logged_at": "2026-12-19"
+  },
+  {
+    "fight": "George Liddard vs Michel Soro",
+    "event": "Michel Soro vs. George Liddard",
+    "missing": [
+      "time"
+    ],
+    "logged_at": "2026-12-19"
+  },
+  {
+    "fight": "Hebert Conceicao Sousa vs Isaias Lucero",
+    "event": "Hebert Conceicao Sousa vs. Isaias Lucero",
+    "missing": [
+      "time"
+    ],
+    "logged_at": "2026-12-19"
+  },
+  {
+    "fight": "Erislandy Lara vs Tim Tszyu",
+    "event": "Tim Tszyu vs. Erislandy Lara",
+    "missing": [
+      "time"
+    ],
+    "logged_at": "2026-12-19"
+  },
+  {
+    "fight": "Devin Haney vs Liam Paro",
+    "event": "",
+    "missing": [
+      "event"
+    ],
+    "logged_at": "2026-12-20"
+  },
+  {
+    "fight": "Brian Norman Jnr vs Abel Ramos",
+    "event": "",
+    "missing": [
+      "event"
+    ],
+    "logged_at": "2026-12-20"
+  },
+  {
+    "fight": "Anthony Cacace vs Nick Ball",
+    "event": "",
+    "missing": [
+      "event"
+    ],
+    "logged_at": "2026-12-20"
+  },
+  {
+    "fight": "Lewis Crocker vs Owen Cooper",
+    "event": "",
+    "missing": [
+      "event",
+      "time"
+    ],
+    "logged_at": "2026-12-20"
+  },
+  {
+    "fight": "Devin Haney vs Liam Paro",
+    "event": "",
+    "missing": [
+      "event"
+    ],
+    "logged_at": "2026-12-20"
+  },
+  {
+    "fight": "Anthony Cacace vs Nick Ball",
+    "event": "",
+    "missing": [
+      "event"
+    ],
+    "logged_at": "2026-12-20"
+  },
+  {
+    "fight": "Lewis Crocker vs Owen Cooper",
+    "event": "",
+    "missing": [
+      "event",
+      "time"
+    ],
+    "logged_at": "2026-12-20"
+  },
+  {
+    "fight": "Anthony Cacace vs Nick Ball",
+    "event": "Anthony Cacace vs. Nick Ball",
+    "missing": [
+      "winner photo"
+    ],
+    "logged_at": "2026-12-20"
+  },
+  {
+    "fight": "Lewis Crocker vs Owen Cooper",
+    "event": "",
+    "missing": [
+      "event",
+      "time"
+    ],
+    "logged_at": "2026-12-20"
+  },
+  {
+    "fight": "C\u00e9dric Doumb\u00e9 vs Jake Paul",
+    "event": "Jake Paul vs. C\u00e9dric Doumb\u00e9",
+    "missing": [
+      "time"
+    ],
+    "logged_at": "2026-12-26"
+  },
+  {
+    "fight": "Chantelle Cameron vs Mikaela Mayer",
+    "event": "Chantelle Cameron vs. Mikaela Mayer II",
+    "missing": [
+      "winner photo"
+    ],
+    "logged_at": "2026-12-26"
+  },
+  {
+    "fight": "Mizuki Hiruta vs Stephanie Silva",
+    "event": "",
+    "missing": [
+      "event",
+      "round",
+      "time"
+    ],
+    "logged_at": "2026-12-26"
+  },
+  {
+    "fight": "Tamm Thibeault vs Melinda Watpool",
+    "event": "",
+    "missing": [
+      "event",
+      "round",
+      "time"
+    ],
+    "logged_at": "2026-12-26"
+  },
+  {
+    "fight": "Skye Nicolson vs Narymane Benloucif Berche",
+    "event": "",
+    "missing": [
+      "event"
+    ],
+    "logged_at": "2026-12-26"
+  },
+  {
+    "fight": "C\u00e9dric Doumb\u00e9 vs Jake Paul",
+    "event": "Jake Paul vs. C\u00e9dric Doumb\u00e9",
+    "missing": [
+      "time"
+    ],
+    "logged_at": "2026-12-26"
+  },
+  {
+    "fight": "C\u00e9dric Doumb\u00e9 vs Jake Paul",
+    "event": "Jake Paul vs. C\u00e9dric Doumb\u00e9",
+    "missing": [
+      "time"
+    ],
+    "logged_at": "2026-12-26"
   }
 ]
