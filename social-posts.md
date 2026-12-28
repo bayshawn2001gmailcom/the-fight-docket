@@ -1,61 +1,63 @@
-# Dec 21, 2026 Issue — Social Posts (STAGED FOR APPROVAL — nothing posted)
+# Dec 28, 2026 Issue — Social Posts (STAGED FOR APPROVAL — nothing posted)
 
 ## Monday X Thread (6 tweets)
 
 **Tweet 1:**
-Devin Haney beat Liam Paro 119-108, 118-109, 117-110 in San Francisco. Two belts at welterweight, one knockdown, zero doubt. He owns half the division now. The other half gets settled in February.
+Cedric Doumbe knocked Jake Paul out cold at 2:59 of Round 6 in Dubai. One left hook. One second left in the round. Second straight KO loss. Paul is 12-3, and the contender talk is over.
 
 **Tweet 2:**
-The fifth round told the fight. Haney dropped Paro with a counter right uppercut, outlanded him all night, and connected at 31% to Paro's 15%.
+The co-main event was the real fight. Chantelle Cameron beat Mikaela Mayer 97-93, 96-94, 96-94 in Dubai.
 
-Haney is 34-0. Paro falls to 28-2.
+CompuBox: Cameron landed 331 punches to Mayer's 261. Power punches: 205 to 139.
 
 **Tweet 3:**
-Haney called for the Ryan Garcia vs. Teofimo Lopez winner in the ring. Garcia's WBC belt is on the line Feb. 6 in Las Vegas. Lopez's WBA belt is still waiting on a WBA ruling.
+Paul said three times that he would retire if he lost to Doumbe. He lost.
 
-Four belts, one ring, no voluntary defense in between.
+In the ring: "I don't think that was the deal."
+
+One day later: back to the drawing board. The word retire never came up.
 
 **Tweet 4:**
-16 seconds. Taylor Lapilus knocked out Mitch McKee at 0:16 of Round 1 to win the inaugural PFL bantamweight title in Lyon.
+Dubai undercard, by the clock:
 
-12 stoppages in 14 fights. A record night to close the PFL year.
+Overeem stopped Zimmerman at 2:59 of Round 5, in his pro boxing debut.
+Thibeault stopped Watpool at 0:28 of Round 2.
+Harvey knocked Morgan out at 2:41 of Round 1.
 
 **Tweet 5:**
-Sunday in Accra: Tony Yoka dropped Jarrell Miller in Round 1. Miller got up and knocked Yoka out at 2:13 of Round 4.
+Christmas Day, St. Petersburg: Eduard Vartanyan got dropped early, then beat Albert Tumenov 48-46, 48-47, 48-47 for the ACA welterweight title.
 
-Miller weighed 312.5 pounds. He is 29-1-2 and talking title shots again.
+Alexander Shlemenko won the middleweight belt at 42.
 
 **Tweet 6:**
-Haney's next fight is the one that matters, and everybody at 147 pounds knows it. Full issue out today in The Fight Docket: the Haney verdict, a 16-second title fight in Lyon, and Miller off the canvas in Accra.
+Full issue out today in The Fight Docket: the complete Paul-Doumbe breakdown, Cameron's 331-punch answer to Mayer, and the UFC court fight turning on lost phones.
 
 Subscribe free at https://www.thefightdocket.com/
 
 ## Wednesday Schedule Card Caption (IG/FB)
 
-One card carries Christmas week. Five title fights ride on it.
+New Year fight week. Four cards, three countries, one exhibition with two different start times.
 
-THU DEC 24 (DAZN PPV + Prime Video PPV, main card 2 p.m. ET)
-🥊 Jake Paul vs. Cedric Doumbe — cruiserweight, 8 rounds, Dubai
+WED DEC 30
+🥊 Night of Knockouts XLV — Detroit
 
-THU DEC 24 (Dubai)
-🥊 Chantelle Cameron vs. Mikaela Mayer — WBO, WBA and WBC women's junior middleweight titles, rematch
+THU DEC 31 (U-NEXT Japan)
+🥊 Akane Fujiwara vs. Peeyalux Sanpokang — OPBF women's super bantamweight title, Tokyo
 
-THU DEC 24 (Dubai)
-🥊 Tammara Thibeault vs. Melinda Watpool — WBO and IBF women's middleweight titles
+SAT JAN 2 (FrontRow PPV)
+🥊 Floyd Mayweather vs. Matty Floyd — eight-round exhibition, Bangkok. Venue says 6 p.m. local. Promoter says 9 p.m. local. Pick one and hope.
 
-THU DEC 24 (Dubai)
-🥊 Skye Nicolson, Mizuki Hiruta and Yokasta Valle all defend world titles on the undercard
+SUN JAN 3, 4 p.m. ET
+🥊 Armando Martinez Rabi vs. Eridson Garcia — WBA lightweight title eliminator, Hollywood, Florida
 
-Full schedule in this week's Fight Docket. Subscribe free at https://www.thefightdocket.com/ (link in bio on Instagram).
+Full schedule in this week's Fight Docket. Link in bio.
 
-## Wednesday Preview Caption (IG/FB)
+## Friday/Saturday Weekend Preview Caption (IG/FB)
 
-Thursday, not the weekend: Paul-Doumbe is the only card that matters this week. 🥊
+Weekend preview 🥊
 
-Christmas Eve in Dubai, Jake Paul returns for the first time since the Joshua knockout, against former kickboxing champion Cedric Doumbe over eight rounds at cruiserweight, 2 p.m. ET on DAZN PPV and Prime Video PPV.
+Saturday in Bangkok: Floyd Mayweather, 49, boxes an eight-round exhibition against Matty Floyd at UOB Live. The advertised stream costs $4.99. The venue and the promoter list start times three hours apart, so set the reminder wide.
 
-The real titles sit underneath it: Chantelle Cameron and Mikaela Mayer run back their junior middleweight unification, and Tammara Thibeault, Skye Nicolson, Mizuki Hiruta and Yokasta Valle all defend belts on one card.
+Sunday in Hollywood, Florida, brings the real stakes: Armando Martinez Rabi (19-0, 17 KOs) vs. Eridson Garcia (24-2, 14 KOs) in a 12-round WBA lightweight title eliminator at Hard Rock Live, 4 p.m. ET. Winner moves to the front of the line for a world title shot.
 
-No other major card is confirmed this week, so the Paul-Doumbe fallout carries the conversation into Christmas. Does a win over Doumbe buy Paul anything at cruiserweight? Drop your pick in the comments.
-
-Subscribe free at https://www.thefightdocket.com/ (link in bio on Instagram).
+Exhibition money or eliminator stakes — which card gets your Saturday and Sunday? Drop it in the comments.
