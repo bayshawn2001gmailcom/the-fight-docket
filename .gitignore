@@ -25,3 +25,8 @@ run_setup.bat
 # Session file contains Instagram tokens — never commit
 instagram_content/.ig_session.json
 beehiiv_session.json
+
+# Secrets — never commit (purged from history Dec 28, 2026)
+.claude/settings.local.json
+beehiiv_cookies.json
+.beehiiv_session.json
