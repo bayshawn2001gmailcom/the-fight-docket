@@ -1,4 +1,19 @@
 
+## 2026-12-28 — Twitter Thread (@thefightdocket)
+
+- Newsletter: newsletter_2026-12-28.html
+- Tweets posted: 6
+- Thread root: https://x.com/thefightdocket/status/2137446102336958799
+
+  T1: Jake Paul outlanded Cedric Doumbe 68-40 through five rounds. Then one left hoo...
+  T2: The co-main event was the real fight. Chantelle Cameron beat Mikaela Mayer 97-...
+  T3: Jake Paul in November: "100% retiring if I lose to this guy." Jake Paul on Chri...
+  T4: Alistair Overeem is 46. On Christmas Eve he made his pro boxing debut and stopp...
+  T5: Alexander Shlemenko is 42 and won another MMA title on Christmas Day. He beat ...
+  T6: Floyd Mayweather's creditors say he owes $15.7 million. They want him to fight...
+
+- Status: ✅ Posted (exact approved text from social-posts.md, via X connector)
+
 ## 2026-09-28 — Twitter Thread (@thefightdocket)
 
 - Newsletter: newsletter_2026-09-28.html

@@ -1,4 +1,4 @@
-# Dec 28, 2026 Issue — Social Posts (STAGED FOR APPROVAL — nothing posted)
+# Dec 28, 2026 Issue — Social Posts (RELEASED Dec 28, 2026 — all posted and verified; see hidden run-notes-2026-12-28-release.md in the goal folder)
 
 ## Monday X Thread (6 tweets)
 
