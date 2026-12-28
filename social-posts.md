@@ -43,9 +43,9 @@ New Year fight week. Five cards, three countries, one exhibition with two differ
 WED DEC 30
 🥊 Night of Knockouts XLV — Detroit
 
-THU DEC 31 (U-NEXT Japan)
-🥊 Kazuto Ioka vs. Reymart Gaballo — Tokyo. Also: Daiya Kira vs. Jean Carlos Vargas for the vacant WBA "regular" flyweight title
-🥊 Super RIZIN 6 — Rajabali Shaidullaev vs. Kyoma Akimoto, RIZIN featherweight title, Nagoya
+THU DEC 31 (Japan)
+🥊 Kazuto Ioka vs. Reymart Gaballo — Tokyo (U-NEXT, Japan only). Also: Daiya Kira vs. Jean Carlos Vargas for the vacant WBA "regular" flyweight title
+🥊 Super RIZIN 6 — Rajabali Shaidullaev vs. Kyoma Akimoto, RIZIN featherweight title, Nagoya (ABEMA PPV)
 
 SAT JAN 2 (FrontRow PPV)
 🥊 Floyd Mayweather vs. Matty Floyd — eight-round exhibition, Bangkok. Venue says 6 p.m. local. Promoter says 9 p.m. local. Pick one and hope.
@@ -59,7 +59,7 @@ Full schedule in this week's Fight Docket. Link in bio.
 
 Weekend preview 🥊
 
-Floyd Mayweather is 49, his creditors want $15.7 million, and on Saturday he boxes an exhibition in Bangkok for a $4.99 stream. Creditors are trying to force him into bankruptcy; on Dec. 23 a Nevada judge refused to let the promoter seek an order stopping the fight. He faces Matty Floyd at UOB Live. The venue and the promoter list start times three hours apart, so set the reminder wide.
+Floyd Mayweather is 49, his creditors want $15.7 million, and on Saturday he boxes an exhibition in Bangkok for a $4.99 stream. Creditors are trying to force him into bankruptcy, which he disputes. On Dec. 23 a Nevada judge kept another promoter, CSI Entertainment, from seeking an order to stop the fight. He faces Matty Floyd at UOB Live. The venue and FrontRow, which is staging the show, list start times three hours apart, so set the reminder wide.
 
 Sunday in Hollywood, Florida, brings the real stakes: Armando Martinez Rabi (19-0, 17 KOs) vs. Eridson Garcia (24-2, 14 KOs) in a 12-round WBA lightweight title eliminator at Hard Rock Live, 4 p.m. ET. Winner moves to the front of the line for a world title shot.
 
